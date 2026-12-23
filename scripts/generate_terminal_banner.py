@@ -35,7 +35,7 @@ ROWS = [
     ("ToolChain", "Git · GitHub · Figma · VS Code"),
     ("Current", "J-Shop · G-Stock"),
     ("Grid.LinkedIn", "/in/jihad-tiazziti"),
-    ("Grid.Instagram", "@ry_vnn17"),
+    ("Grid.Instagram", "@varo__x17"),
 ]
 
 
